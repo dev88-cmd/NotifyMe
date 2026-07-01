@@ -1,0 +1,11 @@
+<resources>
+    <string name="login_email_hint">Email</string>
+    <string name="login_password_hint">Password</string>
+    <string name="login_button_text">Login</string>
+    <string name="login_register_text">Don\'t have an account? Register</string>
+    <string name="login_language_label">Choose Language</string>
+    <string name="login_language_english">English</string>
+    <string name="login_language_hindi">Hindi</string>
+    <string name="invalid_credentials">Invalid Credentials</string>
+    <string name="login_language_gujarati">Gujarati</string>
+</resources>

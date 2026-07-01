@@ -1,0 +1,11 @@
+<resources>
+    <string name="login_email_hint">ઇમેઇલ</string>
+    <string name="login_password_hint">પાસવર્ડ</string>
+    <string name="login_button_text">લૉગિન કરો</string>
+    <string name="login_register_text">એકાઉન્ટ નથી? રજીસ્ટર કરો</string>
+    <string name="login_language_label">ભાષા પસંદ કરો</string>
+    <string name="login_language_english">અંગ્રેજી</string>
+    <string name="login_language_hindi">હિન્દી</string>
+    <string name="login_language_gujarati">ગુજરાતી</string>
+    <string name="invalid_credentials">અમાન્ય ઓળખપત્ર</string>
+</resources>
